@@ -6,7 +6,7 @@
         {
           "name": "Ensaladilla rusa",
           "description": "",
-          "price": 4.8,
+          "price": "4,80",
           "allergens": [
             "huevo",
             "pescado"
@@ -16,14 +16,14 @@
         {
           "name": "Tomate aliñado",
           "description": "",
-          "price": 5,
+          "price": "5,00",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Tomate aliñado con atún",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [
             "pescado"
           ],
@@ -32,7 +32,7 @@
         {
           "name": "Ensaladilla de pimientos asados",
           "description": "",
-          "price": 5.5,
+          "price": "5,50",
           "allergens": [
             "pescado"
           ],
@@ -41,7 +41,7 @@
         {
           "name": "Patatas fritas con alioli",
           "description": "",
-          "price": 3.5,
+          "price": "3,50",
           "allergens": [
             "huevo"
           ],
@@ -50,7 +50,7 @@
         {
           "name": "Croquetas caseras de espinacas y piñones, cocido o ibéricas con huevo duro",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [
             "gluten",
             "huevo",
@@ -62,7 +62,7 @@
         {
           "name": "Croquetas caseras de rabo de toro o de pimiento del piquillo y atún",
           "description": "",
-          "price": 7,
+          "price": "7,00",
           "allergens": [
             "gluten",
             "huevo",
@@ -75,7 +75,7 @@
         {
           "name": "Lagrimitas de pollo",
           "description": "",
-          "price": 6.5,
+          "price": "6,50",
           "allergens": [
             "gluten",
             "huevo"
@@ -85,7 +85,7 @@
         {
           "name": "Morcillitas con queso de cabra caramelizadas con emulsión de naranja",
           "description": "",
-          "price": 6.5,
+          "price": "6,50",
           "allergens": [
             "lacteos"
           ],
@@ -94,7 +94,7 @@
         {
           "name": "Mejillones tigre (4 unidades)",
           "description": "",
-          "price": 8,
+          "price": "8,00",
           "allergens": [
             "moluscos",
             "gluten",
@@ -106,7 +106,7 @@
         {
           "name": "Bolitas de queso picantes",
           "description": "",
-          "price": 5,
+          "price": "5,00",
           "allergens": [
             "gluten",
             "huevo",
@@ -117,7 +117,7 @@
         {
           "name": "Triángulos crujientes de guacamole o queso cheddar",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [
             "gluten",
             "lacteos"
@@ -127,7 +127,7 @@
         {
           "name": "Bombas mexicanas",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [
             "gluten",
             "huevo",
@@ -138,7 +138,7 @@
         {
           "name": "Patatas bravas",
           "description": "",
-          "price": 3.9,
+          "price": "3,90",
           "allergens": [],
           "suggestion": false
         }
@@ -150,7 +150,7 @@
         {
           "name": "Boquerones fritos",
           "description": "El precio puede variar según mercado",
-          "price": 7,
+          "price": "7,00",
           "allergens": [
             "pescado",
             "gluten"
@@ -160,7 +160,7 @@
         {
           "name": "Calamares fritos",
           "description": "",
-          "price": 7,
+          "price": "7,00",
           "allergens": [
             "moluscos",
             "gluten"
@@ -170,7 +170,7 @@
         {
           "name": "Pulpo frito",
           "description": "",
-          "price": 9,
+          "price": "9,00",
           "allergens": [
             "moluscos",
             "gluten"
@@ -180,7 +180,7 @@
         {
           "name": "Bacalao frito",
           "description": "",
-          "price": 8,
+          "price": "8,00",
           "allergens": [
             "pescado",
             "gluten"
@@ -190,7 +190,7 @@
         {
           "name": "Chanquetes con huevo frito",
           "description": "Chanquetes solos: 7 €",
-          "price": 8,
+          "price": "8,00",
           "allergens": [
             "pescado",
             "gluten",
@@ -201,7 +201,7 @@
         {
           "name": "Lomitos de atún a la plancha",
           "description": "",
-          "price": 10,
+          "price": "10,00",
           "allergens": [
             "pescado"
           ],
@@ -210,7 +210,7 @@
         {
           "name": "Jibia frita",
           "description": "",
-          "price": 8.5,
+          "price": "8,50",
           "allergens": [
             "moluscos",
             "gluten"
@@ -220,7 +220,7 @@
         {
           "name": "Brochetitas de langostinos con dátiles (2 uds.)",
           "description": "",
-          "price": 8,
+          "price": "8,00",
           "allergens": [
             "crustaceos"
           ],
@@ -229,7 +229,7 @@
         {
           "name": "Tortillitas de camarones",
           "description": "",
-          "price": 5,
+          "price": "5,00",
           "allergens": [
             "crustaceos",
             "gluten"
@@ -239,7 +239,7 @@
         {
           "name": "Gambas al pil-pil",
           "description": "",
-          "price": 7.5,
+          "price": "7,50",
           "allergens": [
             "crustaceos"
           ],
@@ -248,7 +248,7 @@
         {
           "name": "Gambas rebozadas",
           "description": "",
-          "price": 7,
+          "price": "7,00",
           "allergens": [
             "crustaceos",
             "gluten",
@@ -259,7 +259,7 @@
         {
           "name": "Rosada frita o a la plancha",
           "description": "",
-          "price": 8.5,
+          "price": "8,50",
           "allergens": [
             "pescado",
             "gluten"
@@ -274,21 +274,21 @@
         {
           "name": "Pinchitos de cordero a la moruna caseros (4 uds.)",
           "description": "",
-          "price": 13.5,
+          "price": "13,50",
           "allergens": [],
           "suggestion": true
         },
         {
           "name": "Pinchitos de pollo a la moruna caseros (4 uds.)",
           "description": "",
-          "price": 8,
+          "price": "8,00",
           "allergens": [],
           "suggestion": true
         },
         {
           "name": "Alitas de pollo (6 uds.)",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [
             "gluten"
           ],
@@ -297,7 +297,7 @@
         {
           "name": "Filetitos aliñaos",
           "description": "",
-          "price": 7,
+          "price": "7,00",
           "allergens": [
             "sulfitos"
           ],
@@ -306,14 +306,14 @@
         {
           "name": "Brocheta de pollo o cerdo con patatas",
           "description": "",
-          "price": 11.5,
+          "price": "11,50",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Shawarma con patatas",
           "description": "",
-          "price": 7.5,
+          "price": "7,50",
           "allergens": [
             "gluten",
             "lacteos",
@@ -324,7 +324,7 @@
         {
           "name": "Mini lomitos de cerdo rellenos de pimiento y bechamel con patatas",
           "description": "",
-          "price": 8.5,
+          "price": "8,50",
           "allergens": [
             "gluten",
             "huevo",
@@ -335,7 +335,7 @@
         {
           "name": "Mini cachopos de jamón serrano y bechamel con patatas",
           "description": "Según tamaño, entre 10 € y 13 €",
-          "price": null,
+          "price": "10–13",
           "allergens": [
             "gluten",
             "huevo",
@@ -351,7 +351,7 @@
         {
           "name": "Cuscús de pollo",
           "description": "Fines de semana",
-          "price": 14,
+          "price": "14,00",
           "allergens": [
             "gluten",
             "apio"
@@ -361,7 +361,7 @@
         {
           "name": "Pastela",
           "description": "",
-          "price": 10,
+          "price": "10,00",
           "allergens": [
             "gluten",
             "huevo",
@@ -372,14 +372,14 @@
         {
           "name": "Tajine de ossobuco",
           "description": "Fines de semana",
-          "price": 18.5,
+          "price": "18,50",
           "allergens": [],
           "suggestion": true
         },
         {
           "name": "Rollo casero de pollo",
           "description": "Relleno de verduras, queso y pollo",
-          "price": 7.5,
+          "price": "7,50",
           "allergens": [
             "gluten",
             "lacteos"
@@ -389,7 +389,7 @@
         {
           "name": "Rollo casero de ternera",
           "description": "Relleno de verduras, queso y ternera picada",
-          "price": 9,
+          "price": "9,00",
           "allergens": [
             "gluten",
             "lacteos"
@@ -399,7 +399,7 @@
         {
           "name": "Briwat de calabaza con queso de cabra caramelizado",
           "description": "",
-          "price": 9,
+          "price": "9,00",
           "allergens": [
             "gluten",
             "lacteos"
@@ -409,7 +409,7 @@
         {
           "name": "Briwat de ternera a la moruna, huevo duro y aceitunas",
           "description": "",
-          "price": 10,
+          "price": "10,00",
           "allergens": [
             "gluten",
             "huevo"
@@ -419,7 +419,7 @@
         {
           "name": "Caracoles",
           "description": "Media: 6,50 € · Ración: 8,50 €",
-          "price": null,
+          "price": "6,50 / 8,50",
           "allergens": [
             "moluscos"
           ],
@@ -428,7 +428,7 @@
         {
           "name": "Callos",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [],
           "suggestion": true
         }
@@ -440,7 +440,7 @@
         {
           "name": "Ensalada mediterránea",
           "description": "Lechuga, tomate, cebolla, maíz, zanahoria rallada, atún, aceitunas y orégano",
-          "price": 6,
+          "price": "6,00",
           "allergens": [
             "pescado"
           ],
@@ -449,7 +449,7 @@
         {
           "name": "Ensalada de la casa",
           "description": "Lechuga, maíz, nueces, pasas, miel, queso, cebolla frita y salsa",
-          "price": 7.5,
+          "price": "7,50",
           "allergens": [
             "frutos",
             "lacteos",
@@ -460,7 +460,7 @@
         {
           "name": "Ensalada César",
           "description": "Lechuga, maíz, pasas, tomate, pollo empanado, picatostes, miel negra y salsa",
-          "price": 8.5,
+          "price": "8,50",
           "allergens": [
             "gluten",
             "huevo",
@@ -472,7 +472,7 @@
         {
           "name": "Ensalada griega",
           "description": "Lechugas, frutos secos, pasas, queso de cabra, cebolla caramelizada con emulsión de fresa y vinagreta de la casa",
-          "price": 8.5,
+          "price": "8,50",
           "allergens": [
             "frutos",
             "lacteos",
@@ -483,7 +483,7 @@
         {
           "name": "Ensalada Oasis",
           "description": "Lechuga, maíz, piña, bocas de mar, langostinos y salsa rosa",
-          "price": 8.5,
+          "price": "8,50",
           "allergens": [
             "crustaceos",
             "pescado",
@@ -494,7 +494,7 @@
         {
           "name": "Ensalada turca",
           "description": "Lechuga, maíz, tomate, cebolla, carne de shawarma y salsa de kebab",
-          "price": 8,
+          "price": "8,00",
           "allergens": [
             "lacteos"
           ],
@@ -503,7 +503,7 @@
         {
           "name": "Ensalada rifeña",
           "description": "Lechugas, maíz, manzana, pasas, arroz, pollo rifeño, aceitunas negras y salsa",
-          "price": 9,
+          "price": "9,00",
           "allergens": [],
           "suggestion": false
         }
@@ -515,7 +515,7 @@
         {
           "name": "Hamburguesitas con patatas",
           "description": "",
-          "price": 4.5,
+          "price": "4,50",
           "allergens": [
             "gluten"
           ],
@@ -524,7 +524,7 @@
         {
           "name": "Nuggets con patatas",
           "description": "",
-          "price": 5,
+          "price": "5,00",
           "allergens": [
             "gluten"
           ],
@@ -533,7 +533,7 @@
         {
           "name": "Filete empanado con patatas",
           "description": "",
-          "price": 4.5,
+          "price": "4,50",
           "allergens": [
             "gluten",
             "huevo"
@@ -548,7 +548,7 @@
         {
           "name": "Cerveza Cruzcampo",
           "description": "",
-          "price": 1.9,
+          "price": "1,90",
           "allergens": [
             "gluten"
           ],
@@ -557,7 +557,7 @@
         {
           "name": "Cerveza 5 Estrellas",
           "description": "",
-          "price": 2.3,
+          "price": "2,30",
           "allergens": [
             "gluten"
           ],
@@ -566,7 +566,7 @@
         {
           "name": "Estrella Galicia",
           "description": "",
-          "price": 2.3,
+          "price": "2,30",
           "allergens": [
             "gluten"
           ],
@@ -575,7 +575,7 @@
         {
           "name": "Cervezas en vaso",
           "description": "",
-          "price": 3.2,
+          "price": "3,20",
           "allergens": [
             "gluten"
           ],
@@ -584,7 +584,7 @@
         {
           "name": "Tinto con casera (vaso)",
           "description": "",
-          "price": 2.4,
+          "price": "2,40",
           "allergens": [
             "sulfitos"
           ],
@@ -593,7 +593,7 @@
         {
           "name": "Tinto de verano de botellín",
           "description": "",
-          "price": 2.5,
+          "price": "2,50",
           "allergens": [
             "sulfitos"
           ],
@@ -602,7 +602,7 @@
         {
           "name": "Tinto con limón (vaso)",
           "description": "",
-          "price": 3.2,
+          "price": "3,20",
           "allergens": [
             "sulfitos"
           ],
@@ -611,7 +611,7 @@
         {
           "name": "Copa de Rioja",
           "description": "",
-          "price": 2.5,
+          "price": "2,50",
           "allergens": [
             "sulfitos"
           ],
@@ -620,7 +620,7 @@
         {
           "name": "Copa de Rueda, rosado o Ribera del Duero",
           "description": "",
-          "price": 3,
+          "price": "3,00",
           "allergens": [
             "sulfitos"
           ],
@@ -629,35 +629,35 @@
         {
           "name": "Refresco de botellín",
           "description": "",
-          "price": 1.8,
+          "price": "1,80",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Refresco de lata",
           "description": "",
-          "price": 2.2,
+          "price": "2,20",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Zumos",
           "description": "",
-          "price": 1.5,
+          "price": "1,50",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Tónica",
           "description": "",
-          "price": 2.2,
+          "price": "2,20",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Batidos",
           "description": "",
-          "price": 1.8,
+          "price": "1,80",
           "allergens": [
             "lacteos"
           ],
@@ -666,28 +666,28 @@
         {
           "name": "Agua 1,5 l",
           "description": "",
-          "price": 1.52,
+          "price": "1,52",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Agua 0,5 l",
           "description": "",
-          "price": 1,
+          "price": "1,00",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Combinados (DYC, Ballantine's, J&B, Larios, vodka…)",
           "description": "",
-          "price": 6,
+          "price": "6,00",
           "allergens": [],
           "suggestion": false
         },
         {
           "name": "Combinados (Barceló, Brugal, Cacique, Beefeater…)",
           "description": "",
-          "price": 6.5,
+          "price": "6,50",
           "allergens": [],
           "suggestion": false
         }
@@ -699,7 +699,7 @@
         {
           "name": "Carlsberg",
           "description": "Pilsner danesa",
-          "price": 2,
+          "price": "2,00",
           "allergens": [
             "gluten"
           ],
@@ -708,7 +708,7 @@
         {
           "name": "Voll-Damm",
           "description": "Doble malta",
-          "price": 2,
+          "price": "2,00",
           "allergens": [
             "gluten"
           ],

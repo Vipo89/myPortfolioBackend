@@ -39,11 +39,12 @@ const terrazaDishSchema = new mongoose.Schema(
       default: "",
     },
 
-    // En euros, con decimales (4.8 = 4,80 €)
+    // Texto, para admitir "6,50" y también "6,50 / 8,50" o "10–13"
     price: {
-      type: Number,
+      type: String,
       required: true,
-      min: 0,
+      trim: true,
+      maxlength: 30,
     },
 
     allergens: {

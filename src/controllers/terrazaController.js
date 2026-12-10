@@ -12,11 +12,15 @@ const IMAGE_FOLDER = "barlaterraza";
 
 const isId = (id) => mongoose.Types.ObjectId.isValid(id);
 
-// "4,80" -> 4.8 ; acepta número o texto
-const parsePrice = (value) => {
-  if (typeof value === "number") return value;
-  if (typeof value !== "string") return NaN;
-  return Number(value.replace(/\s|€/g, "").replace(",", "."));
+// "4.8" -> "4,80". Si no es un número simple ("6,50 / 8,50", "10–13"), se deja tal cual.
+const normalizePrice = (value) => {
+  const text = String(value ?? "")
+    .replace(/€/g, "")
+    .trim();
+  if (/^\d+([.,]\d{1,2})?$/.test(text)) {
+    return Number(text.replace(",", ".")).toFixed(2).replace(".", ",");
+  }
+  return text;
 };
 
 // Solo dejamos pasar los campos que se pueden editar
@@ -30,11 +34,11 @@ const pickDishFields = (body) => {
   if (body.visible !== undefined) data.visible = Boolean(body.visible);
 
   if (body.price !== undefined) {
-    const price = parsePrice(body.price);
-    if (Number.isNaN(price) || price < 0) {
+    const price = normalizePrice(body.price);
+    if (!price || price.length > 30) {
       throw new Error("Precio no válido");
     }
-    data.price = Math.round(price * 100) / 100;
+    data.price = price;
   }
 
   if (body.allergens !== undefined) {
@@ -69,10 +73,17 @@ const login = (req, res) => {
     });
   }
 
-  const expected = process.env.TERRAZA_PASSWORD;
+  const expected = (process.env.TERRAZA_PASSWORD || "").trim();
   const { password } = req.body || {};
 
-  if (!expected || !password || !sameSecret(password, expected)) {
+  if (!expected) {
+    console.error("Falta TERRAZA_PASSWORD en las variables de entorno");
+    return res.status(500).json({
+      message: "El panel aún no tiene contraseña configurada en el servidor.",
+    });
+  }
+
+  if (!password || !sameSecret(String(password).trim(), expected)) {
     const expired = entry && entry.until && entry.until <= Date.now();
     const count = (expired ? 0 : entry?.count || 0) + 1;
     attempts.set(ip, {
