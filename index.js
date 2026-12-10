@@ -10,6 +10,7 @@
   const authRouter = require("./src/routers/authRouter");
   const contactRouter = require("./src/routers/contactRouter");
   const aiRouter = require("./src/routers/aiRouter");
+  const terrazaRouter = require("./src/routers/terrazaRouter");
 
   const {
     nfcInteraction,
@@ -25,8 +26,10 @@
       origin: [
         "http://localhost:5173",
         "https://victorparras.com",
+        "https://barlaterraza.com",
+        "https://www.barlaterraza.com",
       ],
-      methods: ["GET", "POST", "PUT", "OPTIONS"],
+      methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
       allowedHeaders: ["Content-Type", "Authorization"],
     })
   );
@@ -37,6 +40,7 @@
   server.use("/auth", authRouter);
   server.use("/contact", contactRouter);
   server.use("/chat", aiRouter);
+  server.use("/terraza", terrazaRouter);
 
   server.get("/nfc/:plaqueId", nfcInteraction);
   server.get("/qr/:plaqueId", qrInteraction);

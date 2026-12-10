@@ -1,23 +1,7 @@
-const jwt = require("jsonwebtoken");
+const requireRole = require("./requireRole");
 
-const authMiddleware = (req, res, next) => {
-  const token = req.headers.authorization;
-
-  if (!token) {
-    return res.status(401).json({
-      message: "No autorizado",
-    });
-  }
-
-  try {
-    jwt.verify(token, process.env.JWT_SECRET);
-
-    next();
-  } catch (error) {
-    return res.status(401).json({
-      message: "Token no válido",
-    });
-  }
-};
+// Rutas de las placas: solo tu token de admin.
+// (Antes valía cualquier token válido; ahora el de La Terraza no entra aquí.)
+const authMiddleware = requireRole("admin");
 
 module.exports = authMiddleware;
