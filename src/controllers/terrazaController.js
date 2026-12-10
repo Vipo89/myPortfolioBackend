@@ -113,7 +113,8 @@ const getCarta = async (req, res) => {
       TerrazaDish.find({ visible: true }).sort({ order: 1, createdAt: 1 }).lean(),
     ]);
 
-    res.set("Cache-Control", "public, max-age=60");
+    // Sin caché: si ella cambia algo, se ve al recargar (Express responde 304 si no ha cambiado)
+    res.set("Cache-Control", "no-cache");
     res.status(200).json({
       categories: categories.map((c) => ({ id: c._id, name: c.name })),
       dishes: dishes.map((d) => ({
